@@ -1,4 +1,4 @@
-const CACHE_NAME = 'meu-patrimonio-pwa-v42';
+const CACHE_NAME = 'meu-patrimonio-pwa-v43';
 const CORE_ASSETS = [
   './',
   './index.html',
